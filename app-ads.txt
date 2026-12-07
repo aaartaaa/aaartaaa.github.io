@@ -1,0 +1,11 @@
+# Authorised digital sellers for apps whose App Store listing gives
+# aaartaaa.github.io as the developer website.
+#
+# Why this file is here and not under /martial-arts-timer/: AdMob crawls the
+# ROOT of the developer domain, so a project page cannot serve it. Martial
+# Arts Timer (App Store 6829938326) was stuck on "Requires review -- limited
+# ad serving" until this existed.
+#
+# Same single publisher line as https://solobay.co.uk/app-ads.txt: the Solo
+# Bay Ltd organisation account. Keep the two in step.
+google.com, pub-6532542769791795, DIRECT, f08c47fec0942fa0
